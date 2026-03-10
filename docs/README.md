@@ -13,7 +13,7 @@ Dokumentacja projektu aplikacji zakupowej dla household:
 - Hosting: Vultr VPS
 - Domena: zakupy.netkam.online
 
-## Spis dokumentĂłw
+## Spis dokumentów
 - docs/product/PRODUCT_VISION.md
 - docs/product/MVP_SCOPE.md
 - docs/product/FEATURES.md
