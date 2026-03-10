@@ -1,109 +1,38 @@
-# MVP Scope
+ï»¿# MVP Scope
 
-## Zakres MVP
-
-MVP ma dostarczyæ dzia³aj¹cy rdzeñ aplikacji zakupowej bez zbêdnych komplikacji.
-
-## U¿ytkownicy MVP
-
-Household:
-- Kamil
-- Kasia
-- Kuba
-
-Wszyscy maj¹ pe³ny dostêp do:
-- dodawania produktów
-- edycji produktów
-- usuwania produktów
-- rozpoczynania zakupów
-- koñczenia zakupów
-
-## Platformy MVP
-
-### Android app
-G³ówna aplikacja do codziennego u¿ycia.
-
-### Web panel
-Prosty panel online do:
-- podgl¹du danych
-- dodawania produktów
-- przegl¹dania katalogu
-- prostych zmian konfiguracyjnych
-
-## Funkcje w MVP
-
-### Auth
-- logowanie Google
-- login / has³o jako backup
-
-### Household
+## V1
+- Google login
+- login + hasÅ‚o jako backup
 - jeden household
-- trzech u¿ytkowników
-- wspólna baza produktów i list
+- 3 uÅ¼ytkownikÃ³w z peÅ‚nym dostÄ™pem
+- wspÃ³lna lista brakÃ³w
+- produkty z iloÅ›ciÄ…, jednostkÄ… i notatkÄ…
+- przypisanie produktu do sklepu
+- przypisanie produktu do kategorii
+- historia zakupÃ³w z datÄ… dodania i realizacji
+- sesja zakupowa dla konkretnego sklepu
+- oznaczanie: kupione / nie znaleziono / czÄ™Å›ciowo kupione / pominiÄ™te
+- smart catalog:
+  - ulubione
+  - najczÄ™Å›ciej kupowane
+  - ostatnio kupowane
+  - chmura tagÃ³w
+  - podpowiedzi
+- list view i grid view
+- zdjÄ™cia produktÃ³w
+- prosty panel web
+- polling podczas aktywnej sesji zakupowej
+- badge `NOWY`
 
-### Lista braków
-- dodawanie produktu
-- edycja produktu
-- usuwanie produktu
-- iloœæ
-- notatka
-- przypisanie do sklepu
-- przypisanie do kategorii
-
-### Katalog produktów
-- zapis produktów do katalogu
-- ponowne u¿ycie produktów
-- ulubione
-- najczêœciej kupowane
-- ostatnio kupowane
-- podpowiedzi przy wpisywaniu
-
-### Tryb zakupów
-- rozpoczêcie zakupów dla konkretnego sklepu
-- filtrowanie tylko produktów dla wybranego sklepu
-- oznaczanie produktów jako:
-  - kupione
-  - nie kupiono
-- kupione znikaj¹ z aktywnej listy
-- niekupione zostaj¹ lub wracaj¹ na listê braków
-
-### Historia
-- data dodania produktu
-- data realizacji
-- status zakupu
-- podstawowa historia zakupów
-
-### Widoki
-- widok lista
-- widok grid
-
-### Sortowanie
-- wed³ug kolejnoœci kategorii w sklepie
-- wed³ug kategorii
-- wed³ug czasu dodania
-
-### Realtime-lite
-- podczas aktywnej sesji zakupowej aplikacja odœwie¿a dane cyklicznie
-- jeœli ktoœ doda nowy produkt do sklepu, osoba robi¹ca zakupy zobaczy go jako nowy wpis z badge `NOWY`
-
-## Œwiadomie poza MVP
-
-Te elementy przechodz¹ do V2 lub póŸniej:
+## V2
 - push notifications
-- skanowanie kodów kreskowych
-- zdjêcia produktów
-- schowek na kody sklepowe
-- bud¿ety i ceny
-- zaawansowane statystyki
-- pe³ny WebSocket realtime
+- skanowanie kodÃ³w kreskowych
+- wallet kodÃ³w sklepowych
+- rozszerzone statystyki
+- lepsze sugestie
 
-## Kryterium sukcesu MVP
-
-MVP jest udane, jeœli household mo¿e realnie u¿ywaæ aplikacji do codziennych zakupów w modelu:
-
-- ktoœ dopisuje braki
-- ktoœ jedzie do konkretnego sklepu
-- kupuje czêœæ rzeczy
-- niekupione rzeczy nie znikaj¹
-- historia pozostaje
-- dodawanie typowych produktów jest szybkie
+## V3
+- peÅ‚en realtime przez WebSocket
+- szablony zakupÃ³w
+- przypomnienia regularnych zakupÃ³w
+- ceny i budÅ¼ety
