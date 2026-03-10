@@ -30,3 +30,5 @@ Pomocniczy panel do:
 ## Hosting
 - Vultr VPS
 - zakupy.netkam.online
+
+Szczegóły wizualne i kolorystyka: `docs/design/DESIGN_SYSTEM.md`

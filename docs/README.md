@@ -28,3 +28,7 @@ Dokumentacja projektu aplikacji zakupowej dla household:
 - docs/architecture/STORE_CATEGORY_ORDER.md
 - docs/infra/ENVIRONMENT.md
 - docs/infra/DEPLOYMENT_VULTR.md
+
+## Design
+System kolorów, styl UI i zasady wizualne:
+- docs/design/DESIGN_SYSTEM.md

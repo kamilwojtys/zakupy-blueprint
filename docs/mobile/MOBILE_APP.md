@@ -54,3 +54,5 @@
 - szybkie dodawanie ma być szybsze niż ręczne pisanie
 - aktywny shopping mode ma być wygodny jedną ręką
 - grid view ma pokazywać większe zdjęcia produktów
+
+Szczegóły wizualne i kolorystyka: `docs/design/DESIGN_SYSTEM.md`

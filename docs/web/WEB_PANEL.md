@@ -39,3 +39,5 @@ Pomocniczy panel do zarządzania systemem online.
 ### History
 - lista sesji zakupowych
 - filtry
+
+Szczegóły wizualne i kolorystyka: `docs/design/DESIGN_SYSTEM.md`
